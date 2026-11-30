@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- dotnet build -p:Demo=CS8600 のように指定すると、警告が出るコードを有効にする -->
+    <DefineConstants>$(DefineConstants);$(Demo)</DefineConstants>
+  </PropertyGroup>
+
+</Project>
